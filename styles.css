@@ -108,6 +108,7 @@ a {
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: clamp(0.5rem, 2.5vw, 2rem);
 }
 
@@ -425,41 +426,35 @@ h2 {
 }
 
 .releases-header {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.5fr);
-  align-items: end;
-  gap: 2rem;
   margin-bottom: clamp(4rem, 7vw, 7rem);
-}
-
-.releases-header .eyebrow {
-  grid-column: 1 / -1;
-  margin-bottom: 0;
 }
 
 .releases-header h1 {
   margin-bottom: 0;
-  font-size: clamp(4rem, 10vw, 9rem);
-}
-
-.releases-header > p:last-child {
-  margin-bottom: 1rem;
-  font-size: clamp(1.1rem, 2vw, 1.5rem);
-  font-weight: 700;
+  font-size: clamp(3.4rem, 10vw, 9rem);
 }
 
 .release-section {
   margin-bottom: clamp(3rem, 6vw, 6rem);
 }
 
-.release-section > h2 {
+.catalog-art {
+  display: block;
+  width: min(100%, 60rem);
   margin-bottom: 2rem;
-  font-size: clamp(2rem, 4vw, 4rem);
+  border: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.catalog-art img,
+.release-art {
+  height: auto;
 }
 
 .release-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: clamp(2rem, 4vw, 4rem);
 }
 
@@ -509,7 +504,7 @@ h2 {
   transform: rotate(-1deg);
 }
 
-.release-card h3 {
+.release-card h2 {
   margin: 0 0 0.75rem;
   font-family: "Arial Black", Impact, sans-serif;
   font-size: clamp(2rem, 4vw, 4rem);
@@ -760,7 +755,6 @@ h2 {
     grid-template-columns: 1fr;
   }
 
-  .releases-header,
   .release-grid {
     grid-template-columns: 1fr;
   }
