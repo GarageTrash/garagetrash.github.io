@@ -459,7 +459,7 @@ h2 {
 
 .release-card {
   max-width: 48rem;
-  padding: clamp(1rem, 2vw, 2rem);
+  padding: clamp(0.75rem, 2vw, 2rem);
   border: var(--line);
   background: var(--paper);
   box-shadow: var(--shadow);
@@ -470,13 +470,18 @@ h2 {
   transform: rotate(0.8deg);
 }
 
+.release-card-variants {
+  grid-column: 1 / -1;
+  max-width: 66rem;
+}
+
 .release-card .catalog-line {
   color: var(--green);
 }
 
 .cover-variants {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 22rem));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(0.75rem, 2vw, 1.5rem);
   margin-bottom: 2rem;
 }
@@ -484,7 +489,6 @@ h2 {
 .cover-variants img,
 .release-art {
   width: 100%;
-  max-width: 22rem;
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
@@ -780,6 +784,10 @@ h2 {
 
   .wordmark small {
     display: none;
+  }
+
+  .cover-variants {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .release-details div {
