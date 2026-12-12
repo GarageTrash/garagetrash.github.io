@@ -470,45 +470,17 @@ h2 {
   transform: rotate(0.8deg);
 }
 
-.release-card-variants {
-  grid-column: 1 / -1;
-  max-width: 66rem;
-}
-
 .release-card .catalog-line {
   color: var(--green);
 }
 
-.cover-variants {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(0.75rem, 2vw, 1.5rem);
-  margin-bottom: 2rem;
-}
-
-.cover-variants img,
 .release-art {
   width: 100%;
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
-  border: var(--line);
-}
-
-.cover-variants img {
-  box-shadow: 4px 4px 0 var(--ink);
-}
-
-.cover-variants img:first-child {
-  transform: rotate(-1deg);
-}
-
-.cover-variants img:last-child {
-  transform: rotate(1deg);
-}
-
-.release-art {
   margin-bottom: 2rem;
+  border: var(--line);
   box-shadow: 5px 5px 0 var(--green);
   transform: rotate(-1deg);
 }
@@ -784,10 +756,6 @@ h2 {
 
   .wordmark small {
     display: none;
-  }
-
-  .cover-variants {
-    grid-template-columns: minmax(0, 1fr);
   }
 
   .release-details div {
